@@ -1,0 +1,11 @@
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\bin\Debug\net10.0\Nucleo.Visitas.Shared.deps.json
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\bin\Debug\net10.0\Nucleo.Visitas.Shared.dll
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\bin\Debug\net10.0\Nucleo.Visitas.Shared.pdb
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\Nucleo.Visitas.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\Nucleo.Visitas.Shared.AssemblyInfoInputs.cache
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\Nucleo.Visitas.Shared.AssemblyInfo.cs
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\Nucleo.Visitas.Shared.csproj.CoreCompileInputs.cache
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\Nucleo.Visitas.Shared.dll
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\refint\Nucleo.Visitas.Shared.dll
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\Nucleo.Visitas.Shared.pdb
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\Shared\obj\Debug\net10.0\ref\Nucleo.Visitas.Shared.dll

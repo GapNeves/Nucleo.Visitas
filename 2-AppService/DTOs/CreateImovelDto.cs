@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Nucleo.Visitas.AppService.DTOs
+{
+    public class CreateImovelDto
+    {
+        public string Titulo { get; set; }
+        public string Endereco { get; set; }
+        public string Cidade { get; set; }
+        public decimal Preco { get; set; }
+    }
+}

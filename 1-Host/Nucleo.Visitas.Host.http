@@ -1,0 +1,6 @@
+@Nucleo.Visitas.Host_HostAddress = http://localhost:5082
+
+GET {{Nucleo.Visitas.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

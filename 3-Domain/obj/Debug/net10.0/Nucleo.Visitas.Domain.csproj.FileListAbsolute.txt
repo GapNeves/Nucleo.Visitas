@@ -1,0 +1,11 @@
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\bin\Debug\net10.0\Nucleo.Visitas.Domain.deps.json
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\bin\Debug\net10.0\Nucleo.Visitas.Domain.dll
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\bin\Debug\net10.0\Nucleo.Visitas.Domain.pdb
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\Nucleo.Visitas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\Nucleo.Visitas.Domain.AssemblyInfoInputs.cache
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\Nucleo.Visitas.Domain.AssemblyInfo.cs
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\Nucleo.Visitas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\Nucleo.Visitas.Domain.dll
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\refint\Nucleo.Visitas.Domain.dll
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\Nucleo.Visitas.Domain.pdb
+C:\Users\dti-\Documents\Pessoal\Proj\Nucleo.Visitas\3-Domain\obj\Debug\net10.0\ref\Nucleo.Visitas.Domain.dll
